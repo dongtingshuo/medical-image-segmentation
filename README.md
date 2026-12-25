@@ -1,8 +1,8 @@
 # Medical Image Segmentation
 
 [![Docs](https://github.com/dongtingshuo/medical-image-segmentation/actions/workflows/docs.yml/badge.svg?branch=main)](https://github.com/dongtingshuo/medical-image-segmentation/actions/workflows/docs.yml)
-[![HF Space preflight](https://github.com/dongtingshuo/medical-image-segmentation/actions/workflows/publish-hf-space.yml/badge.svg?branch=main)](https://github.com/dongtingshuo/medical-image-segmentation/actions/workflows/publish-hf-space.yml)
-[![HF unetplusplus-efficientnet-b3-isic2017](https://github.com/dongtingshuo/medical-image-segmentation/actions/workflows/publish-hf-unetplusplus-efficientnet-b3-isic2017.yml/badge.svg?branch=main)](https://github.com/dongtingshuo/medical-image-segmentation/actions/workflows/publish-hf-unetplusplus-efficientnet-b3-isic2017.yml)
+[![CD HF Space - GPU pending](https://img.shields.io/badge/CD%20HF%20Space-GPU%20pending-orange?style=flat)](https://github.com/dongtingshuo/medical-image-segmentation/actions/workflows/publish-hf-space.yml) [![HF Space preflight](https://img.shields.io/github/actions/workflow/status/dongtingshuo/medical-image-segmentation/publish-hf-space.yml?branch=main&event=workflow_dispatch&label=HF%20Space%20preflight)](https://github.com/dongtingshuo/medical-image-segmentation/actions/workflows/publish-hf-space.yml)
+[![CD HF Model](https://img.shields.io/github/actions/workflow/status/dongtingshuo/medical-image-segmentation/publish-hf-unetplusplus-efficientnet-b3-isic2017.yml?branch=main&event=push&label=CD%20HF%20Model)](https://github.com/dongtingshuo/medical-image-segmentation/actions/workflows/publish-hf-unetplusplus-efficientnet-b3-isic2017.yml)
 [![CI](https://github.com/dongtingshuo/medical-image-segmentation/actions/workflows/ci.yml/badge.svg?branch=main)](https://github.com/dongtingshuo/medical-image-segmentation/actions/workflows/ci.yml)
 [![Release](https://img.shields.io/github/v/release/dongtingshuo/medical-image-segmentation)](https://github.com/dongtingshuo/medical-image-segmentation/releases/latest)
 [![Status: Maintenance](https://img.shields.io/badge/status-maintenance-blue.svg)](#project-status--项目状态)
