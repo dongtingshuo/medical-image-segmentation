@@ -1,12 +1,15 @@
 # {{title}}
 
-[![Docs](https://github.com/dongtingshuo/medical-image-segmentation/actions/workflows/docs.yml/badge.svg)](https://github.com/dongtingshuo/medical-image-segmentation/actions/workflows/docs.yml)
-[![HF Space](https://github.com/dongtingshuo/medical-image-segmentation/actions/workflows/publish-hf-space.yml/badge.svg)](https://github.com/dongtingshuo/medical-image-segmentation/actions/workflows/publish-hf-space.yml)
-[![HF unetplusplus-efficientnet-b3-isic2017](https://github.com/dongtingshuo/medical-image-segmentation/actions/workflows/publish-hf-unetplusplus-efficientnet-b3-isic2017.yml/badge.svg)](https://github.com/dongtingshuo/medical-image-segmentation/actions/workflows/publish-hf-unetplusplus-efficientnet-b3-isic2017.yml)
-[![CI](https://github.com/dongtingshuo/medical-image-segmentation/actions/workflows/ci.yml/badge.svg)](https://github.com/dongtingshuo/medical-image-segmentation/actions/workflows/ci.yml)
+[![Docs](https://github.com/dongtingshuo/medical-image-segmentation/actions/workflows/docs.yml/badge.svg?branch=main)](https://github.com/dongtingshuo/medical-image-segmentation/actions/workflows/docs.yml)
+[![HF Space preflight](https://github.com/dongtingshuo/medical-image-segmentation/actions/workflows/publish-hf-space.yml/badge.svg?branch=main)](https://github.com/dongtingshuo/medical-image-segmentation/actions/workflows/publish-hf-space.yml)
+[![HF unetplusplus-efficientnet-b3-isic2017](https://github.com/dongtingshuo/medical-image-segmentation/actions/workflows/publish-hf-unetplusplus-efficientnet-b3-isic2017.yml/badge.svg?branch=main)](https://github.com/dongtingshuo/medical-image-segmentation/actions/workflows/publish-hf-unetplusplus-efficientnet-b3-isic2017.yml)
+[![CI](https://github.com/dongtingshuo/medical-image-segmentation/actions/workflows/ci.yml/badge.svg?branch=main)](https://github.com/dongtingshuo/medical-image-segmentation/actions/workflows/ci.yml)
 [![Release](https://img.shields.io/github/v/release/dongtingshuo/medical-image-segmentation)](https://github.com/dongtingshuo/medical-image-segmentation/releases/latest)
 [![Status: Maintenance](https://img.shields.io/badge/status-maintenance-blue.svg)](#project-status--项目状态)
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
+[![Python 3.10–3.12](https://img.shields.io/badge/Python-3.10%E2%80%933.12-3776AB?logo=python&logoColor=white)](https://www.python.org/)
+[![PyTorch segmentation](https://img.shields.io/badge/PyTorch-segmentation-EE4C2C?logo=pytorch&logoColor=white)](https://pytorch.org/)
+[![Default model](https://img.shields.io/badge/Hugging%20Face-Default%20model-FFD21E?logo=huggingface&logoColor=black)](https://huggingface.co/TingshuoDong/unetplusplus-efficientnet-b3-isic2017)
 
 **English:** {{summary_en}}  
 **中文：** {{summary_zh}}
@@ -898,8 +901,8 @@ See [Publishing guide / 发布说明](HF-PUBLISH.md) for the reviewed artifact a
 
 ## Documentation source / 文档统一来源
 
-Edit `docs/project-docs.json` for shared facts and `docs/readme-templates/` for platform-specific wording; run `python scripts/render_project_docs.py` to regenerate the documents. The Docs workflow validates and commits generated Markdown on main. HF publication remains gated until the reviewed artifacts and trusted publisher are configured.
+Edit `docs/project-docs.json` for shared facts and `docs/readme-templates/` for platform-specific wording; run `python scripts/render_project_docs.py` to regenerate the documents. The Docs workflow validates and commits generated Markdown on main. Model CD is connected. The GPU Space is pending free-hosting availability; its workflow badge may represent a preflight rather than a live app.
 
-共同事实更新 `docs/project-docs.json`，平台专属文案修改 `docs/readme-templates/`，执行上述渲染命令生成文档。主分支 Docs 工作流可自动更新生成文档；HF 发布仍须完成可信发布授权及产物核验。
+共同事实更新 `docs/project-docs.json`，平台专属文案修改 `docs/readme-templates/`，执行上述渲染命令生成文档。主分支 Docs 工作流可自动更新生成文档；模型权重已接通 HF CD；GPU Space 尚待免费托管名额，演示徽章仅代表工作流预检，非在线运行状态。
 
 [Documentation source / 文档统一来源](docs/DOCUMENTATION_SOURCE.md)
