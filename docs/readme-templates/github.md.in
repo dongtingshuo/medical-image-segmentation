@@ -11,6 +11,17 @@
 [![PyTorch segmentation](https://img.shields.io/badge/PyTorch-segmentation-EE4C2C?logo=pytorch&logoColor=white)](https://pytorch.org/)
 [![Default model](https://img.shields.io/badge/Hugging%20Face-Default%20model-FFD21E?logo=huggingface&logoColor=black)](https://huggingface.co/TingshuoDong/unetplusplus-efficientnet-b3-isic2017)
 
+[![Dataset](https://img.shields.io/badge/Dataset-ISIC%202017-334155?style=flat)](DATASET.md)
+[![Recommended](https://img.shields.io/badge/Recommended-U--Net%2B%2B%20EfficientNet--B3-334155?style=flat)](https://huggingface.co/TingshuoDong/unetplusplus-efficientnet-b3-isic2017)
+[![Default checkpoint](https://img.shields.io/badge/Default%20checkpoint-{{model_version}}-334155?style=flat)](https://github.com/dongtingshuo/medical-image-segmentation/releases/tag/v1.0.0)
+[![Validation Dice](https://img.shields.io/badge/Validation%20Dice-{{dice}}-334155?style=flat)](https://github.com/dongtingshuo/medical-image-segmentation/releases/tag/v1.0.0)
+[![Validation IoU](https://img.shields.io/badge/Validation%20IoU-{{iou}}-334155?style=flat)](https://github.com/dongtingshuo/medical-image-segmentation/releases/tag/v1.0.0)
+![Export](https://img.shields.io/badge/Export-ONNX%20%2F%20TorchScript-334155?style=flat)
+![UI](https://img.shields.io/badge/UI-Gradio-F97316?style=flat)
+[![Docker](https://img.shields.io/badge/Docker-CPU%20demo-2496ED?style=flat&logo=docker&logoColor=white)](Dockerfile)
+[![Tests](https://img.shields.io/badge/Tests-pytest%20%2F%20smoke-334155?style=flat)](.github/workflows/ci.yml)
+![Scope](https://img.shields.io/badge/Scope-Research%20only-64748b?style=flat)
+
 **English:** {{summary_en}}  
 **中文：** {{summary_zh}}
 
