@@ -1,0 +1,36 @@
+{
+  "schema": 1,
+  "values": {
+    "title": "Medical Image Segmentation",
+    "summary_en": "Skin lesion segmentation with improved U-Net models.",
+    "summary_zh": "基于 U-Net 改进模型的皮肤病灶图像分割系统。",
+    "model_name": "U-Net++ EfficientNet-B3",
+    "model_version": "v1.0.0",
+    "archive_version": "v1.6.0",
+    "dice": "0.872120",
+    "iou": "0.792033",
+    "precision": "0.905242",
+    "recall": "0.881161",
+    "val_loss": "0.153719",
+    "baseline_dice": "0.839209",
+    "baseline_iou": "0.749852",
+    "dice_delta": "0.032911",
+    "iou_delta": "0.042181",
+    "threshold": "0.35",
+    "space_title": "Skin Lesion Segmentation Studio"
+  },
+  "outputs": [
+    {
+      "template": "docs/readme-templates/github.md.in",
+      "output": "README.md"
+    },
+    {
+      "template": "docs/readme-templates/hf-unet.md.in",
+      "output": "docs/generated/hf-models/unetplusplus-efficientnet-b3-isic2017/README.md"
+    },
+    {
+      "template": "docs/readme-templates/hf-space.md.in",
+      "output": "hf-space/README.md"
+    }
+  ]
+}

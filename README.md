@@ -1,5 +1,8 @@
 # Medical Image Segmentation
 
+[![Docs](https://github.com/dongtingshuo/medical-image-segmentation/actions/workflows/docs.yml/badge.svg)](https://github.com/dongtingshuo/medical-image-segmentation/actions/workflows/docs.yml)
+[![HF Space](https://github.com/dongtingshuo/medical-image-segmentation/actions/workflows/publish-hf-space.yml/badge.svg)](https://github.com/dongtingshuo/medical-image-segmentation/actions/workflows/publish-hf-space.yml)
+[![HF unetplusplus-efficientnet-b3-isic2017](https://github.com/dongtingshuo/medical-image-segmentation/actions/workflows/publish-hf-unetplusplus-efficientnet-b3-isic2017.yml/badge.svg)](https://github.com/dongtingshuo/medical-image-segmentation/actions/workflows/publish-hf-unetplusplus-efficientnet-b3-isic2017.yml)
 [![CI](https://github.com/dongtingshuo/medical-image-segmentation/actions/workflows/ci.yml/badge.svg)](https://github.com/dongtingshuo/medical-image-segmentation/actions/workflows/ci.yml)
 [![Release](https://img.shields.io/github/v/release/dongtingshuo/medical-image-segmentation)](https://github.com/dongtingshuo/medical-image-segmentation/releases/latest)
 [![Status: Maintenance](https://img.shields.io/badge/status-maintenance-blue.svg)](#project-status--项目状态)
@@ -892,3 +895,11 @@ This project is released under the MIT License. See [LICENSE](LICENSE) for detai
 ## Hugging Face publishing / 自动发布
 
 See [Publishing guide / 发布说明](HF-PUBLISH.md) for the reviewed artifact and demo publication workflow.
+
+## Documentation source / 文档统一来源
+
+Edit `docs/project-docs.json` for shared facts and `docs/readme-templates/` for platform-specific wording; run `python scripts/render_project_docs.py` to regenerate the documents. The Docs workflow validates and commits generated Markdown on main. HF publication remains gated until the reviewed artifacts and trusted publisher are configured.
+
+共同事实更新 `docs/project-docs.json`，平台专属文案修改 `docs/readme-templates/`，执行上述渲染命令生成文档。主分支 Docs 工作流可自动更新生成文档；HF 发布仍须完成可信发布授权及产物核验。
+
+[Documentation source / 文档统一来源](docs/DOCUMENTATION_SOURCE.md)
