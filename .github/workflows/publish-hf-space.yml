@@ -47,8 +47,6 @@ jobs:
           cp hf-space/app.py hf-stage/app.py
           test -f hf-space/requirements.txt && test ! -L hf-space/requirements.txt
           cp hf-space/requirements.txt hf-stage/requirements.txt
-          test -f hf-space/synthetic-example.png && test ! -L hf-space/synthetic-example.png
-          cp hf-space/synthetic-example.png hf-stage/synthetic-example.png
           python -m py_compile hf-stage/app.py
           rm -rf hf-stage/__pycache__
           test -f hf-stage/README.md

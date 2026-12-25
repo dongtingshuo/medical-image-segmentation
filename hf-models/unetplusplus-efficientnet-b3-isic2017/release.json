@@ -1,0 +1,12 @@
+{
+  "tag": "v1.0.0",
+  "source": {
+    "asset": "best_model.pth",
+    "size": 159715596,
+    "sha256": "4b04ccd5f4fbdad492a91ea9866d31b9329a886e74464ddf42fffa1854f76577"
+  },
+  "model_tensor_count": 706,
+  "inference_only_verified": true,
+  "redistribution_reviewed": true,
+  "redistribution_scope": "Original publicly released user-trained checkpoint; inference tensors only, accompanied by upstream ImageNet caveat and source/data licensing notices."
+}

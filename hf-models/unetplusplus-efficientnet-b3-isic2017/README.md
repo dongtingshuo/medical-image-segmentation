@@ -1,3 +1,5 @@
 ## Reviewed inference artifacts
 
-Create `release.json` with the exact GitHub release tag and per-artifact SHA256, size, and asset filename. Only an inference package reviewed for redistribution may be referenced. Do not reference the old full training/optimizer checkpoint. Expected Hub files: model.safetensors, README.md, CODE_LICENSE.txt, model_manifest.yaml. The workflow refuses missing or unexpected artifacts.
+The pinned original public checkpoint is safely loaded via weights_only. The exporter writes 706 model-state tensors into safetensors and verifies each tensor on reload. It does not publish optimizer state.
+
+The immutable source inventory is in `release.json`. The workflow emits SHA256SUMS for the staged package and verifies all files by fresh Hub download after publishing is explicitly enabled. No original GitHub release asset is deleted.

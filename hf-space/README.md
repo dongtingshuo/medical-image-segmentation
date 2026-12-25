@@ -2,7 +2,7 @@
 title: Skin Lesion Segmentation Studio
 short_description: U-Net++ mask and overlay | Research demo only
 sdk: gradio
-sdk_version: "5.49.1"
+sdk_version: "6.17.3"
 app_file: app.py
 license: mit
 ---
