@@ -888,3 +888,7 @@ This project is intended only for medical image segmentation experiments and eng
 This project is released under the MIT License. See [LICENSE](LICENSE) for details.
 
 本项目基于 MIT License 开源，详情见 [LICENSE](LICENSE)。
+
+## Hugging Face publishing / 自动发布
+
+See [Publishing guide / 发布说明](HF-PUBLISH.md) for the reviewed artifact and demo publication workflow.
